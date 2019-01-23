@@ -2,9 +2,9 @@
 ## I need an easter egg
 I need a tasty easter egg
 
-A|B
+tasty|ain't it?
 -|-
-C|D
+i know|shut up
 
 ![easter](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bg-easter-eggs.jpg/220px-Bg-easter-eggs.jpg)
 
